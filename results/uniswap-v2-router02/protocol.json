@@ -1,0 +1,19 @@
+{
+  "scenario": "uniswap-v2-router02",
+  "selection": "First whole million-block boundary after the Router02 deployment, followed by exactly 10000 blocks. Fixed before examining any performance results.",
+  "network": "Ethereum mainnet",
+  "blocks_half_open": [11000000, 11010000],
+  "factory": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+  "router": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+  "reads": "Committed direct Router02 -> factory getPair(address,address) calls, with ancestor-success filtering and actual return value as the oracle.",
+  "writes": "All committed PairCreated events at the factory. History from block 10000000, continuous event counter from 1, check both boundary lengths. Match successful createPair calls to events and actual return values within the window.",
+  "key": "First 20 bytes of Ethereum Keccak-256 over concatenated canonical 20-byte addresses, sorted lexicographically; reject any observed prefix collision.",
+  "value": "20-byte pool address. Zero denotes absence.",
+  "session": "One continuous Router02 caller, cold at window start, no scheduled reset. Classify consecutive different canonical pairs as switches.",
+  "cache_bytes": 1048576,
+  "page_bytes": 4096,
+  "snapshot_controller": false,
+  "arms": ["compact-deep", "compact-leaf"],
+  "primary": "Complete-window bidirectional application bytes against matched strong simple-leaf. Include every committed read and all factory writes.",
+  "secondary": "Switch slice inherits cache history. Count selected internal digests, first direct same-session reuse across pairs and gross per-query byte savings and extra bytes."
+}

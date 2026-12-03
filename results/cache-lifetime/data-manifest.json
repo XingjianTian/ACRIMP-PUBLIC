@@ -1,0 +1,294 @@
+{
+  "block_start": 112034650,
+  "block_end_exclusive": 113330650,
+  "blocks_per_day": 43200,
+  "start_timestamp": 1699668077,
+  "initial_members": 194065,
+  "final_members": 209130,
+  "queries": 66513,
+  "key_reads": 66734,
+  "writes": 15286,
+  "key_writes": 15511,
+  "tentative": 2,
+  "undo": 2,
+  "write_groups": 15290,
+  "input_sha256": "49909775315c0acefcee8d00363e7b3b91e6379fa6f834d07dedc9cfe5f2b687",
+  "benchmark_source_sha256": "98433a15e19bdf803836423b0ae46b2dec53f4f544c17176decfa937e1d466ae",
+  "read_answers_sha256": "f8c3a041b47c881092d3ad40d8a79fbaf4aee7d677452e07d11ff7473838b641",
+  "daily": [
+    {
+      "day": 0,
+      "block_start": 112034650,
+      "queries": 1808,
+      "key_reads": 1808,
+      "writes": 228,
+      "key_writes": 228,
+      "final_members": 194293
+    },
+    {
+      "day": 1,
+      "block_start": 112077850,
+      "queries": 472,
+      "key_reads": 507,
+      "writes": 110,
+      "key_writes": 145,
+      "final_members": 194368
+    },
+    {
+      "day": 2,
+      "block_start": 112121050,
+      "queries": 530,
+      "key_reads": 536,
+      "writes": 82,
+      "key_writes": 88,
+      "final_members": 194444
+    },
+    {
+      "day": 3,
+      "block_start": 112164250,
+      "queries": 769,
+      "key_reads": 785,
+      "writes": 244,
+      "key_writes": 260,
+      "final_members": 194672
+    },
+    {
+      "day": 4,
+      "block_start": 112207450,
+      "queries": 1007,
+      "key_reads": 1008,
+      "writes": 465,
+      "key_writes": 466,
+      "final_members": 195136
+    },
+    {
+      "day": 5,
+      "block_start": 112250650,
+      "queries": 2035,
+      "key_reads": 2064,
+      "writes": 411,
+      "key_writes": 440,
+      "final_members": 195518
+    },
+    {
+      "day": 6,
+      "block_start": 112293850,
+      "queries": 594,
+      "key_reads": 598,
+      "writes": 96,
+      "key_writes": 100,
+      "final_members": 195610
+    },
+    {
+      "day": 7,
+      "block_start": 112337050,
+      "queries": 432,
+      "key_reads": 434,
+      "writes": 68,
+      "key_writes": 70,
+      "final_members": 195676
+    },
+    {
+      "day": 8,
+      "block_start": 112380250,
+      "queries": 355,
+      "key_reads": 355,
+      "writes": 56,
+      "key_writes": 56,
+      "final_members": 195732
+    },
+    {
+      "day": 9,
+      "block_start": 112423450,
+      "queries": 327,
+      "key_reads": 335,
+      "writes": 53,
+      "key_writes": 61,
+      "final_members": 195777
+    },
+    {
+      "day": 10,
+      "block_start": 112466650,
+      "queries": 552,
+      "key_reads": 566,
+      "writes": 87,
+      "key_writes": 101,
+      "final_members": 195850
+    },
+    {
+      "day": 11,
+      "block_start": 112509850,
+      "queries": 549,
+      "key_reads": 554,
+      "writes": 85,
+      "key_writes": 90,
+      "final_members": 195930
+    },
+    {
+      "day": 12,
+      "block_start": 112553050,
+      "queries": 381,
+      "key_reads": 383,
+      "writes": 71,
+      "key_writes": 73,
+      "final_members": 195999
+    },
+    {
+      "day": 13,
+      "block_start": 112596250,
+      "queries": 365,
+      "key_reads": 365,
+      "writes": 48,
+      "key_writes": 48,
+      "final_members": 196047
+    },
+    {
+      "day": 14,
+      "block_start": 112639450,
+      "queries": 428,
+      "key_reads": 428,
+      "writes": 74,
+      "key_writes": 74,
+      "final_members": 196121
+    },
+    {
+      "day": 15,
+      "block_start": 112682650,
+      "queries": 561,
+      "key_reads": 561,
+      "writes": 97,
+      "key_writes": 97,
+      "final_members": 196218
+    },
+    {
+      "day": 16,
+      "block_start": 112725850,
+      "queries": 407,
+      "key_reads": 443,
+      "writes": 81,
+      "key_writes": 117,
+      "final_members": 196263
+    },
+    {
+      "day": 17,
+      "block_start": 112769050,
+      "queries": 447,
+      "key_reads": 451,
+      "writes": 64,
+      "key_writes": 68,
+      "final_members": 196323
+    },
+    {
+      "day": 18,
+      "block_start": 112812250,
+      "queries": 505,
+      "key_reads": 511,
+      "writes": 83,
+      "key_writes": 89,
+      "final_members": 196400
+    },
+    {
+      "day": 19,
+      "block_start": 112855450,
+      "queries": 421,
+      "key_reads": 421,
+      "writes": 64,
+      "key_writes": 64,
+      "final_members": 196464
+    },
+    {
+      "day": 20,
+      "block_start": 112898650,
+      "queries": 369,
+      "key_reads": 369,
+      "writes": 51,
+      "key_writes": 51,
+      "final_members": 196515
+    },
+    {
+      "day": 21,
+      "block_start": 112941850,
+      "queries": 429,
+      "key_reads": 429,
+      "writes": 90,
+      "key_writes": 92,
+      "tentative": 1,
+      "undo": 1,
+      "final_members": 196605
+    },
+    {
+      "day": 22,
+      "block_start": 112985050,
+      "queries": 802,
+      "key_reads": 811,
+      "writes": 169,
+      "key_writes": 178,
+      "final_members": 196765
+    },
+    {
+      "day": 23,
+      "block_start": 113028250,
+      "queries": 887,
+      "key_reads": 904,
+      "writes": 136,
+      "key_writes": 153,
+      "final_members": 196884
+    },
+    {
+      "day": 24,
+      "block_start": 113071450,
+      "queries": 715,
+      "key_reads": 725,
+      "writes": 91,
+      "key_writes": 101,
+      "final_members": 196965
+    },
+    {
+      "day": 25,
+      "block_start": 113114650,
+      "queries": 1218,
+      "key_reads": 1218,
+      "writes": 219,
+      "key_writes": 219,
+      "final_members": 197184
+    },
+    {
+      "day": 26,
+      "block_start": 113157850,
+      "queries": 4972,
+      "key_reads": 4987,
+      "writes": 1126,
+      "key_writes": 1141,
+      "final_members": 198295
+    },
+    {
+      "day": 27,
+      "block_start": 113201050,
+      "queries": 15050,
+      "key_reads": 15050,
+      "writes": 3695,
+      "key_writes": 3695,
+      "final_members": 201990
+    },
+    {
+      "day": 28,
+      "block_start": 113244250,
+      "queries": 17788,
+      "key_reads": 17790,
+      "writes": 4356,
+      "key_writes": 4358,
+      "final_members": 206344
+    },
+    {
+      "day": 29,
+      "block_start": 113287450,
+      "queries": 11338,
+      "key_reads": 11338,
+      "writes": 2786,
+      "key_writes": 2788,
+      "tentative": 1,
+      "undo": 1,
+      "final_members": 209130
+    }
+  ]
+}

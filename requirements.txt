@@ -1,0 +1,4 @@
+numpy==2.5.4
+eth-abi==5.2.0
+eth-hash[pycryptodome]==0.7.1
+pycryptodome==3.24.1

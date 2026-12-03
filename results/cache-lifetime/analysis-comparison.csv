@@ -1,0 +1,65 @@
+period_days,method_id,method,scope,traffic_B,cpu_s,queries
+0,proofcache,ProofCache 完整系统,all,20138159,7.191183,66513
+0,proofcache,ProofCache 完整系统,switch,16396251,4.347202,35654
+0,cmp-router,带缓存紧凑证明,all,20775500,6.331531,66513
+0,cmp-router,带缓存紧凑证明,switch,17139138,3.852259,35654
+0,miller-both-side,强化 Miller 移植,all,22179332,5.938351,66513
+0,miller-both-side,强化 Miller 移植,switch,18053544,3.602626,35654
+0,pickle-demand,按需 PICKLE 移植,all,21690468,6.219802,66513
+0,pickle-demand,按需 PICKLE 移植,switch,17965721,3.941126,35654
+0,jmt,原生 JMT＋缓存,all,34860471,3.198356,66513
+0,jmt,原生 JMT＋缓存,switch,29858290,1.576284,35654
+0,compact-deep,选层（内层）,all,20071646,6.973741,66513
+0,compact-deep,选层（内层）,switch,16360597,4.215015,35654
+0,compact-leaf,强简单叶,all,20189435,6.373114,66513
+0,compact-leaf,强简单叶,switch,16473041,3.823443,35654
+0,compact-frontier,固定位置,all,21690468,6.555376,66513
+0,compact-frontier,固定位置,switch,17965721,4.110963,35654
+7,proofcache,ProofCache 完整系统,all,20318068,5.641893,66513
+7,proofcache,ProofCache 完整系统,switch,16568639,3.387285,35654
+7,cmp-router,带缓存紧凑证明,all,20922813,5.880905,66513
+7,cmp-router,带缓存紧凑证明,switch,17281419,3.591184,35654
+7,miller-both-side,强化 Miller 移植,all,22326213,5.626739,66513
+7,miller-both-side,强化 Miller 移植,switch,18195403,3.348499,35654
+7,pickle-demand,按需 PICKLE 移植,all,21839245,6.430291,66513
+7,pickle-demand,按需 PICKLE 移植,switch,18109400,4.022521,35654
+7,jmt,原生 JMT＋缓存,all,35353855,2.53436,66513
+7,jmt,原生 JMT＋缓存,switch,30335729,1.294003,35654
+7,compact-deep,选层（内层）,all,20251555,5.942963,66513
+7,compact-deep,选层（内层）,switch,16532985,3.586942,35654
+7,compact-leaf,强简单叶,all,20364619,5.908945,66513
+7,compact-leaf,强简单叶,switch,16642802,3.577068,35654
+7,compact-frontier,固定位置,all,21839245,6.201823,66513
+7,compact-frontier,固定位置,switch,18109400,3.808426,35654
+3,proofcache,ProofCache 完整系统,all,20491107,6.224087,66513
+3,proofcache,ProofCache 完整系统,switch,16736256,3.679425,35654
+3,cmp-router,带缓存紧凑证明,all,21061515,5.851668,66513
+3,cmp-router,带缓存紧凑证明,switch,17414733,3.510872,35654
+3,miller-both-side,强化 Miller 移植,all,22464462,5.554452,66513
+3,miller-both-side,强化 Miller 移植,switch,18328551,3.290542,35654
+3,pickle-demand,按需 PICKLE 移植,all,21980152,6.345869,66513
+3,pickle-demand,按需 PICKLE 移植,switch,18244859,4.041589,35654
+3,jmt,原生 JMT＋缓存,all,35721177,2.491099,66513
+3,jmt,原生 JMT＋缓存,switch,30689295,1.263242,35654
+3,compact-deep,选层（内层）,all,20424594,5.957473,66513
+3,compact-deep,选层（内层）,switch,16700602,3.528742,35654
+3,compact-leaf,强简单叶,all,20536443,5.761573,66513
+3,compact-leaf,强简单叶,switch,16808803,3.516621,35654
+3,compact-frontier,固定位置,all,21980152,5.90718,66513
+3,compact-frontier,固定位置,switch,18244859,3.693548,35654
+1,proofcache,ProofCache 完整系统,all,20932667,6.706579,66513
+1,proofcache,ProofCache 完整系统,switch,17170260,4.059912,35654
+1,cmp-router,带缓存紧凑证明,all,21415157,6.405846,66513
+1,cmp-router,带缓存紧凑证明,switch,17763032,3.84676,35654
+1,miller-both-side,强化 Miller 移植,all,22816293,6.097181,66513
+1,miller-both-side,强化 Miller 移植,switch,18675088,3.605789,35654
+1,pickle-demand,按需 PICKLE 移植,all,22339587,6.828845,66513
+1,pickle-demand,按需 PICKLE 移植,switch,18598779,4.280461,35654
+1,jmt,原生 JMT＋缓存,all,36579319,2.483585,66513
+1,jmt,原生 JMT＋缓存,switch,31534717,1.265893,35654
+1,compact-deep,选层（内层）,all,20866154,6.325516,66513
+1,compact-deep,选层（内层）,switch,17134606,3.835077,35654
+1,compact-leaf,强简单叶,all,20963692,5.755256,66513
+1,compact-leaf,强简单叶,switch,17230037,3.539868,35654
+1,compact-frontier,固定位置,all,22339587,6.001263,66513
+1,compact-frontier,固定位置,switch,18598779,3.714395,35654

@@ -1,0 +1,5 @@
+scope,queries,leaf_B,adaptive_B,net_saved_B,pct_of_own_leaf_traffic
+Signature service · address switch,3590,976240,893626,82614,8.462468245513397
+Signature service · other reads,30194,3425465,3423801,1664,0.048577346433257965
+Other callers · address switch,32064,16253797,16240980,12817,0.07885542067493521
+Other callers · other reads,665,308190,307747,443,0.14374249651189203
