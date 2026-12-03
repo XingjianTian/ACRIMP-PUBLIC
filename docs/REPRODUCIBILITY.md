@@ -2,6 +2,18 @@
 
 [Repository overview](../README.md) · [简体中文简介](../README.zh-CN.md)
 
+## What the replays measure
+
+![Architecture of the trusted publisher, query service, and verifying client](figures/fig-architecture.png)
+
+The publisher builds a derived key-value index and authenticates its versioned root. The query service assembles a proof using an estimate of the client's cache contents. The client checks the checkpoint, reconstructs the root from the reply and its own cache, and admits new digests only after verification. These replays authenticate checkpoints with a deterministic benchmark HMAC key.
+
+Each comparison starts from the same index state and replays the same ordered reads and writes. Within each pair, the arms share the cache budget and reset schedule. Before comparing traffic, check that the verified roots and answers agree. The metric is total application-layer bytes in both directions.
+
+- Start with the [offline smoke test](#offline-smoke-test) to check the implementation using the bundled fixture.
+- Run the [Farcaster replay](#farcaster-30-day-replay) to compare the complete system and to isolate the stopping rule in a separate pair of arms.
+- Run the [Router02 replay](#uniswap-v2-router02-replay) to test the same stopping-rule comparison on a different workload.
+
 ## Setup
 
 Use CPython 3.14. Run the commands from the repository root in a POSIX shell. The data acquisition steps also require `curl` and access to public archival endpoints.
@@ -63,7 +75,12 @@ python results/cache-lifetime/replay.py --rep 0 --ttl 1
 python results/cache-lifetime/service-mechanism-replay.py
 ```
 
-The cache limit is 1 MiB per caller. `proofcache` is the implementation label for complete ACRIMP, and `cmp-router` is cached compact with the same snapshot controller. The `compact-deep` and `compact-leaf` arms isolate stopping depth with snapshot routing disabled.
+The cache limit is 1 MiB per caller. Use these two comparisons to answer different questions.
+
+| Question | Arms | Shared conditions |
+| --- | --- | --- |
+| How much traffic does the complete system use against cached compact multiproofs? | `proofcache` (ACRIMP) vs. `cmp-router` | Same snapshot controller |
+| What does allowing an internal-node stop change? | `compact-deep` vs. `compact-leaf` | Same tree, proof codec, and cache policy, with snapshot routing disabled |
 
 | Arm | Application bytes with daily resets |
 | --- | ---: |
@@ -72,7 +89,15 @@ The cache limit is 1 MiB per caller. `proofcache` is the implementation label fo
 | `compact-deep` | 20,866,154 |
 | `compact-leaf` | 20,963,692 |
 
-The [comparison ledger](../results/cache-lifetime/analysis-comparison.csv) includes all reset periods. The [selection ledger](../results/comparison-design/selector.csv) reports each subset against its own leaf-only traffic. In the signature-service switch subset, internal-node stopping saves 82,614 of 976,240 B across 3,590 queries.
+### Interpret the Farcaster results
+
+![Farcaster traffic savings by cache reset schedule and by caller group](figures/fig-empirical-overview.png)
+
+The left panel compares complete ACRIMP with each baseline as the cache is cleared more often. In this trace, savings against cached compact multiproofs fall from 3.07% with no resets to 2.25% with daily resets. The [comparison ledger](../results/cache-lifetime/analysis-comparison.csv) gives the underlying traffic totals.
+
+The right panel uses daily resets. Each bar divides the bytes saved by the baseline's bytes for that group. The green bars compare stopping rules, and the blue bars compare complete systems. Across all 33,784 signature-service queries, internal-node stopping saves 1.91% against the leaf-only arm, while complete ACRIMP uses 1.51% more traffic than cached compact. Among the 3,590 signature-service address switches, internal-node stopping saves 82,614 of 976,240 B (8.46%). Across all 66,513 queries, it saves 0.47%. The [selection ledger](../results/comparison-design/selector.csv) gives the counts and totals by subgroup.
+
+To check the caller-group bars, sum `request_B + reply_B` in each arm's daily-reset per-query output. Use the service caller defined in [the service replay](../results/cache-lifetime/service-mechanism-replay.py) for the signature-service group, and filter to `type == "switch"` for its address switches. The [two-query example](../README.md#how-reuse-works-across-two-queries) illustrates the stopping rule in a separate 72-hour trace.
 
 To reconstruct all Python replay arms across all cache lifetimes and run the ledger checks, use the following commands. The driver skips completed arm, lifetime, and repetition combinations in its output directory.
 
